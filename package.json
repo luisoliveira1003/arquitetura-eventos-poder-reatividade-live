@@ -1,0 +1,19 @@
+{
+  "name": "arquitetura-eventos-poder-reatividade-live",
+  "version": "1.0.0",
+  "description": "Exemplos da live Arquitetura Orientada a Eventos – O Poder da Reatividade.",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "vitest"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "ts-node": "^10.9.2",
+    "vitest": "^2.0.0",
+    "@types/node": "^20.11.0"
+  }
+}
